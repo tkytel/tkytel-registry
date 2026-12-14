@@ -344,6 +344,12 @@
       "name": "くらげ局",
       "prefix": "495",
       "mantela": "https://monolith-rave.xyz/tkytel/mantera.json"
+    },
+    {
+      "identifier": "a1d9fe8a-4bb7-4a98-b4ee-ba9a378b7619",
+      "name": "Seitendan-PBX",
+      "prefix": "211",
+      "mantela": "https://seitendan.com/.well-known/mantela.json"
     }
   ]
 }
